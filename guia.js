@@ -206,7 +206,7 @@ function schedulingLink(row, extra = []) {
   const detail = row.querySelector('div small')?.textContent
   const prefix = row.querySelector('strong small') ? 'a partir de ' : ''
   return whatsappLink([
-    'Olá, Estúdio SNC! 👋',
+    'Olá, Estúdio SNC!',
     'Vi o site e quero agendar uma sessão.',
     '',
     '*Serviço:* ' + label,
@@ -214,7 +214,7 @@ function schedulingLink(row, extra = []) {
     '*Valor de referência:* ' + prefix + money(row),
     ...extra,
     '',
-    'Quais datas e horários vocês têm disponíveis? Obrigado(a)! 🙏'
+    'Quais datas e horários vocês têm disponíveis? Obrigado(a)!'
   ])
 }
 function recommend(path,key,delivery,budget) {
